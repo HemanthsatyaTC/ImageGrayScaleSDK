@@ -1,0 +1,17 @@
+{
+  "installationFolder": "/Users/hemanth/AndroidStudioProjects/projects/ImageGrayScaleSDK/OpenCV/build/intermediates/prefab_package/release/prefab",
+  "gradlePath": ":OpenCV",
+  "packageInfo": {
+    "packageName": "OpenCV",
+    "packageSchemaVersion": 2,
+    "packageDependencies": [],
+    "modules": [
+      {
+        "moduleName": "opencv_jni_shared",
+        "moduleHeaders": "/Users/hemanth/AndroidStudioProjects/projects/ImageGrayScaleSDK/OpenCV/native/jni/include",
+        "moduleExportLibraries": [],
+        "abis": []
+      }
+    ]
+  }
+}
